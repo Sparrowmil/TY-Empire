@@ -1,0 +1,3 @@
+name,category,price_ngn,slug,brand,product_type,status,variant_name,sku,compare_at_ngn,stock_quantity,weight_grams,image_url,image_alt,short_description,description,is_featured
+"Radiance Vitamin C Serum",skincare,18500,radiance-vitamin-c-serum,TY Empire,ready_stock,active,30ml,TY-EXM-SERUM-30,22000,12,120,,Radiance Vitamin C Serum,"A brightening daily serum example row.","Example ready-stock product with a variant, compare-at price and opening stock.",true
+"Cloud Musk Eau de Parfum",fragrances,24000,,TY Empire,import_on_demand,draft,50ml,,,0,350,,,"An import-on-demand fragrance example row.","Example row showing an auto-generated slug and SKU with draft status.",false

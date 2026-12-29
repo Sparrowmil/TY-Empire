@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ty-charcoal: #171717;
+  --ty-champagne: #d5bfa6;
+  --ty-ivory: #f5f0e8;
+  --ty-white: #ffffff;
+  --ty-bronze: #8b6b55;
+  --ty-stone: #6b635b;
+  --ty-border: #e5ddd2;
+  --ty-onyx: #0e0c0b;
+  --ty-espresso: #241a15;
+  --ty-plum: #2a1e1a;
+  --ty-warm: #faf6f0;
+  --ty-goldlight: #e8cfaa;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--ty-ivory);
+  --color-foreground: var(--ty-charcoal);
+  --color-charcoal: var(--ty-charcoal);
+  --color-champagne: var(--ty-champagne);
+  --color-ivory: var(--ty-ivory);
+  --color-pure: var(--ty-white);
+  --color-bronze: var(--ty-bronze);
+  --color-stone: var(--ty-stone);
+  --color-line: var(--ty-border);
+  --color-onyx: var(--ty-onyx);
+  --color-espresso: var(--ty-espresso);
+  --color-plum: var(--ty-plum);
+  --color-warm: var(--ty-warm);
+  --color-goldlight: var(--ty-goldlight);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--ty-ivory);
+  color: var(--ty-charcoal);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+/* Keep focus states crisp and accessible across customer & admin surfaces */
+:focus-visible {
+  outline: 2px solid var(--ty-bronze);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: var(--ty-champagne);
+  color: var(--ty-charcoal);
 }
